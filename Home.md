@@ -8,5 +8,5 @@
 ## Documentation
 Click [here](https://github.com/tkdkel/SYS-265-Network-Storage-Project/wiki/Documentation) to see our process of setting up the project
 
-## Test Script
+## Important Links/Info
 
